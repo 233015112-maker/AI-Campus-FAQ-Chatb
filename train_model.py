@@ -25,7 +25,7 @@ vectorizer = TfidfVectorizer()
 X = vectorizer.fit_transform(questions)
 
 # Step 4: Train the machine learning model
-model = LogisticRegression(C=10.0, max_iter=1000)
+model = LogisticRegression(C=15.0, max_iter=1000)
 
 model.fit(X, labels)
 

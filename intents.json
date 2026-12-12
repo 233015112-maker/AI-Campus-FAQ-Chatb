@@ -258,21 +258,21 @@
     {
       "tag": "campus_facilities",
       "patterns": [
-        "What facilities are available at EDU?",
-        "Does EDU have a cafeteria?",
-        "Is there a canteen on campus?",
-        "Does the university have a prayer room?",
-        "What amenities are available on campus?",
-        "Does EDU have a computer lab?",
-        "Are there sports facilities at EDU?",
-        "Does the campus have a common room?",
-        "Is there a parking area at EDU?",
-        "What facilities does the campus provide?",
-        "Does EDU have a student lounge?",
-        "Are there recreational facilities on campus?",
-        "Can you tell me about EDU campus facilities?",
-        "Does the university have a medical facility?",
-        "What can students use on campus?"
+          "Does EDU have a cafeteria?",
+          "Is there a canteen on campus?",
+          "What food items are available at EDU?",
+          "What food is available in the campus cafeteria?",
+          "What can students eat at EDU?",
+          "Does EDU cafeteria sell snacks?",
+          "Is food available on campus?",
+          "Where can I buy food at EDU?",
+          "Does the campus canteen serve meals?",
+          "Does the university have a prayer room?",
+          "Does EDU have a computer lab?",
+          "Are there sports facilities at EDU?",
+          "Does the campus have a common room?",
+          "Is there a parking area at EDU?",
+          "Does the university have a medical facility?"
       ],
       "responses": [
         "For the latest information about EDU campus facilities and student amenities, please visit the official university website at https://www.eastdelta.edu.bd/ or contact the university administration."
