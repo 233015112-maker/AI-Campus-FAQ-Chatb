@@ -1,0 +1,399 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Is anyone there?",
+        "How are you?",
+        "Hi there",
+        "Greetings",
+        "Can you help me?",
+        "Hey chatbot",
+        "Hello chatbot",
+        "Hi, I need some information",
+        "Are you available?"
+      ],
+      "responses": [
+        "Hello! Welcome to East Delta University FAQ Chatbot. How can I help you?",
+        "Hi! Welcome to EDU. What would you like to know?"
+      ]
+    },
+    {
+      "tag": "university_info",
+      "patterns": [
+        "Where is EDU located?",
+        "Tell me about East Delta University",
+        "What is EDU?",
+        "Where is East Delta University situated?",
+        "Is EDU a private university?",
+        "What is the full name of EDU?",
+        "When was East Delta University established?",
+        "What is the motto of EDU?",
+        "Tell me about the university",
+        "Where is the EDU campus?",
+        "Which city is East Delta University in?",
+        "Give me some information about EDU",
+        "What makes East Delta University unique?",
+        "Can you introduce East Delta University?",
+        "I want to know about EDU"
+      ],
+      "responses": [
+        "East Delta University is a private university located at Abdullah Al Noman Road, Noman Society, East Nasirabad, Khulshi, Chattogram. Its motto is Advancing Knowledge, Enriching Lives."
+      ]
+    },
+    {
+      "tag": "admissions",
+      "patterns": [
+        "How can I apply for admission?",
+        "What is the admission process?",
+        "How do I get admitted to EDU?",
+        "How can I enroll at East Delta University?",
+        "When does admission start?",
+        "Is admission open now?",
+        "How do I submit an application?",
+        "Where can I apply for admission?",
+        "What documents are required for admission?",
+        "How can I get an admission form?",
+        "Can I apply online?",
+        "What are the admission requirements?",
+        "How do I register as a new student?",
+        "What is the procedure for joining EDU?",
+        "I want to study at East Delta University"
+      ],
+      "responses": [
+        "You can apply online through the EDU admission portal: https://admissions.eastdelta.edu.bd/. You can also contact the Office of Admissions for assistance."
+      ]
+    },
+    {
+      "tag": "admission_eligibility",
+      "patterns": [
+        "What are the admission requirements at EDU?",
+        "What qualifications do I need for admission?",
+        "Am I eligible to apply to EDU?",
+        "What is the minimum GPA required for admission?",
+        "Can I apply after completing HSC?",
+        "Can O Level and A Level students apply?",
+        "What grades are required for admission?",
+        "Do I need a specific GPA to get admitted?",
+        "Can I apply while waiting for my results?",
+        "What academic qualifications are accepted?",
+        "Who can apply for undergraduate admission?",
+        "Are there any subject requirements for admission?",
+        "What are the eligibility criteria for CSE?",
+        "Can students from any group apply?",
+        "Do admission requirements differ by program?"
+      ],
+      "responses": [
+        "According to EDU's admission FAQ, HSC graduates and students with O Levels (5 subjects) and A Levels (2 subjects), or equivalent qualifications, can apply. Students awaiting results may also apply for provisional admission. Requirements can vary by program."
+      ]
+    },
+    {
+      "tag": "programs",
+      "patterns": [
+        "What programs does EDU offer?",
+        "Which courses are available at East Delta University?",
+        "Does EDU offer a CSE degree?",
+        "What undergraduate programs are available?",
+        "Does EDU offer a BBA program?",
+        "What postgraduate programs does EDU have?",
+        "Can I study computer science at EDU?",
+        "What engineering programs are available?",
+        "Does EDU offer an MBA?",
+        "Which degree programs can I choose?",
+        "What subjects can I major in at EDU?",
+        "Does EDU offer an English degree?",
+        "What master's programs are available?",
+        "List the academic programs offered by EDU",
+        "Which courses can I enroll in?"
+      ],
+      "responses": [
+        "EDU offers programs including BBA, BSBA & AI, BSc in CSE, EEE and ETE, BA in English, and BSc in Economics. Postgraduate programs include MBA, MPPL, MSc in CSE and ETE, and other programs. Visit https://www.eastdelta.edu.bd/ for details."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "Where is the EDU library?",
+        "What are the library opening hours?",
+        "When does the library close?",
+        "Does EDU have a library?",
+        "Is the university library open on weekends?",
+        "Can students borrow books from the library?",
+        "How can I access the university library?",
+        "Does EDU have an online library?",
+        "Can I access e-books at EDU?",
+        "What resources are available in the library?",
+        "Does the library provide research journals?",
+        "Where can I find academic books?",
+        "How do I use the digital library?",
+        "Can students study in the library?",
+        "Tell me about the EDU library facilities"
+      ],
+      "responses": [
+        "EDU provides an e-Library with access to thousands of journals and articles. For physical library opening hours and current services, please check with the university through its official website."
+      ]
+    },
+    {
+      "tag": "tuition_fees",
+      "patterns": [
+        "How much is the tuition fee at EDU?",
+        "What are the tuition fees?",
+        "How much does it cost to study at EDU?",
+        "What is the total cost of studying at East Delta University?",
+        "How much do I need to pay per semester?",
+        "What is the admission fee?",
+        "How much is the semester fee?",
+        "Can you tell me about university fees?",
+        "What are the fees for CSE?",
+        "How much does the BBA program cost?",
+        "Is there a payment plan for tuition fees?",
+        "How can I pay my university fees?",
+        "Where can I get the fee structure?",
+        "Are tuition fees different for each department?",
+        "What is the cost of undergraduate programs?"
+      ],
+      "responses": [
+        "EDU tuition fees depend on the selected academic program. You can check the fee structure on the relevant program page at https://www.eastdelta.edu.bd/ or contact the university's Finance and Accounts Office."
+      ]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": [
+        "Does EDU offer scholarships?",
+        "How can I get a scholarship?",
+        "Are scholarships available at EDU?",
+        "What scholarship opportunities are available?",
+        "Does the university provide financial aid?",
+        "How do I apply for a scholarship?",
+        "Can I get a merit-based scholarship?",
+        "Are there scholarships for good academic results?",
+        "Does EDU offer tuition fee waivers?",
+        "What are the scholarship requirements?",
+        "Is financial assistance available for students?",
+        "How can I reduce my tuition fees through scholarships?",
+        "Does EDU provide need-based scholarships?",
+        "Where can I find scholarship information?",
+        "Who should I contact about scholarships?"
+      ],
+      "responses": [
+        "Yes! EDU offers different scholarships and financial support schemes, including merit-based and need-based support. Eligibility and benefits depend on the scheme. Visit https://scholarships.eastdelta.edu.bd/ for details."
+      ]
+    },
+    {
+      "tag": "student_services",
+      "patterns": [
+        "What student services does EDU provide?",
+        "What services are available for students?",
+        "Does EDU provide student support?",
+        "Where can I get student assistance?",
+        "How can I access student services?",
+        "Does the university have a student support office?",
+        "Where can students get administrative help?",
+        "How do I access the administrative hub?",
+        "What facilities are available to help students?",
+        "Can I get help with university paperwork?",
+        "Where can I solve student-related problems?",
+        "Does EDU provide academic support?",
+        "How can I get assistance from the university?",
+        "What support is available for current students?",
+        "Where can I find student service information?"
+      ],
+      "responses": [
+        "EDU provides an administrative service hub for students. It connects students with offices such as the Registrar, Finance and Accounts, Controller of Examinations, Central Library and IT Service. Visit https://virtualhub.eastdelta.edu.bd/administrative."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact EDU?",
+        "What is the university phone number?",
+        "What is the official email address of EDU?",
+        "How do I contact the university administration?",
+        "Where can I find EDU contact information?",
+        "Can I speak to someone from the university?",
+        "How can I reach East Delta University?",
+        "Give me the university contact details",
+        "What is the admission office phone number?",
+        "How can I contact the admission office?",
+        "Where is the university office located?",
+        "Can you provide the university email?",
+        "How do I get in touch with EDU?",
+        "Who should I contact for university information?",
+        "I need to contact the EDU office"
+      ],
+      "responses": [
+        "East Delta University, Abdullah Al Noman Road, Noman Society, East Nasirabad, Khulshi, Chattogram 4209. Phone: +88 01311 10 45 31, +88 01311 10 45 32, +88 01311 10 45 34, +88 01311 10 45 37. Email: enquiry@eastdelta.edu.bd."
+      ]
+    },
+    {
+      "tag": "departments",
+      "patterns": [
+        "What departments are available at EDU?",
+        "How many departments does EDU have?",
+        "Which academic departments are there?",
+        "What are the departments of East Delta University?",
+        "Does EDU have a CSE department?",
+        "Is there an English department?",
+        "Which department offers business studies?",
+        "Does EDU have an electrical engineering department?",
+        "What academic divisions does EDU offer?",
+        "Tell me about the university departments",
+        "Which departments can I choose from?",
+        "What subjects can I study at EDU?",
+        "Does EDU have an economics department?",
+        "Which department offers computer science?",
+        "List the academic departments of EDU"
+      ],
+      "responses": [
+        "East Delta University offers academic programs in areas including Business Administration, Computer Science and Engineering, Electrical and Electronic Engineering, Electronics and Telecommunication Engineering, English and Economics. Visit https://www.eastdelta.edu.bd/ for current department information."
+      ]
+    },
+    {
+      "tag": "campus_facilities",
+      "patterns": [
+        "What facilities are available at EDU?",
+        "Does EDU have a cafeteria?",
+        "Is there a canteen on campus?",
+        "Does the university have a prayer room?",
+        "What amenities are available on campus?",
+        "Does EDU have a computer lab?",
+        "Are there sports facilities at EDU?",
+        "Does the campus have a common room?",
+        "Is there a parking area at EDU?",
+        "What facilities does the campus provide?",
+        "Does EDU have a student lounge?",
+        "Are there recreational facilities on campus?",
+        "Can you tell me about EDU campus facilities?",
+        "Does the university have a medical facility?",
+        "What can students use on campus?"
+      ],
+      "responses": [
+        "For the latest information about EDU campus facilities and student amenities, please visit the official university website at https://www.eastdelta.edu.bd/ or contact the university administration."
+      ]
+    },
+    {
+      "tag": "faculty",
+      "patterns": [
+        "Who are the faculty members at EDU?",
+        "Who teaches at East Delta University?",
+        "Can I see the list of teachers?",
+        "Who are the professors at EDU?",
+        "Who are the lecturers in the CSE department?",
+        "Where can I find faculty information?",
+        "Tell me about the university teachers",
+        "Who is the head of the department?",
+        "Who teaches computer science at EDU?",
+        "Can I get information about EDU professors?",
+        "Where can I find the faculty directory?",
+        "Who are the academic staff members?",
+        "Does EDU have experienced faculty members?",
+        "How can I contact a faculty member?",
+        "Show me the list of university instructors"
+      ],
+      "responses": [
+        "You can find faculty profiles and academic staff information through the relevant academic department at https://www.eastdelta.edu.bd/. For specific faculty information, please contact the university."
+      ]
+    },
+    {
+      "tag": "academic_calendar",
+      "patterns": [
+        "Where can I find the academic calendar?",
+        "When does the semester start?",
+        "When does the new semester begin?",
+        "What is the academic schedule?",
+        "When will classes start?",
+        "When does the semester end?",
+        "What are the important academic dates?",
+        "Where can I check the university calendar?",
+        "When is the semester break?",
+        "What is the class schedule for this semester?",
+        "When will the next semester begin?",
+        "Does EDU publish an academic calendar?",
+        "Show me the academic calendar",
+        "When are the university holidays?",
+        "What are the dates for the current academic session?"
+      ],
+      "responses": [
+        "For current semester dates, registration deadlines and academic schedules, please check the latest academic calendar published by East Delta University or contact the Registrar's Office."
+      ]
+    },
+    {
+      "tag": "examinations",
+      "patterns": [
+        "When will the exams take place?",
+        "What is the examination schedule?",
+        "Where can I find the exam routine?",
+        "When are the midterm exams?",
+        "When are the final exams?",
+        "How can I check my exam dates?",
+        "Does EDU publish an exam routine?",
+        "Where can I download the examination schedule?",
+        "When will the semester examinations start?",
+        "What is the date of my next exam?",
+        "How do I get information about examinations?",
+        "When will the exam results be published?",
+        "Where can I find examination notices?",
+        "What are the rules for university examinations?",
+        "How can I prepare for the upcoming exams?"
+      ],
+      "responses": [
+        "For examination routines, result publication dates and examination-related information, please contact EDU's Controller of Examinations or visit the official university website."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thank you so much",
+        "Thanks a lot",
+        "I appreciate your help",
+        "That was helpful",
+        "You helped me a lot",
+        "Many thanks",
+        "I am grateful",
+        "Thanks for the information",
+        "Thanks for your assistance",
+        "Great, thank you",
+        "That answers my question",
+        "I appreciate it",
+        "Thanks for explaining"
+      ],
+      "responses": [
+        "You're welcome! I'm happy to help. Feel free to ask me anything else about East Delta University.",
+        "My pleasure! Let me know if you have any other questions about EDU."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Goodbye",
+        "Bye",
+        "See you later",
+        "See you soon",
+        "Talk to you later",
+        "I have to go",
+        "That's all for now",
+        "Thank you, bye",
+        "Have a nice day",
+        "See you next time",
+        "I am leaving now",
+        "End this conversation",
+        "Catch you later",
+        "Good night",
+        "Take care"
+      ],
+      "responses": [
+        "Goodbye! Thank you for using the EDU Campus FAQ Chatbot.",
+        "Have a great day! Best wishes from East Delta University FAQ Chatbot."
+      ]
+    }
+  ]
+}
