@@ -1,22 +1,20 @@
 
 import joblib
 
-# Load trained model and vectorizer
+ # Load trained model and vectorizer
 model = joblib.load("model/chatbot_model.pkl")
 vectorizer = joblib.load("model/vectorizer.pkl")
 
 questions = [
-    "Where is EDU located?",
-    "Does EDU offer CSE?",
-    "How can I apply for admission?",
-    "Does EDU offer scholarships?",
-    "Does EDU have a cafeteria?",
-    "Who are the faculty members?",
-    "What are the library opening hours?",
-    "asdfghjkl random question",
+    "Fuck you",
 "What is the weather today?",
 "Who is the president of Bangladesh?",
-"Tell me a joke"
+"Tell me a joke",
+"What is the capital of Japan?",
+"Where is EDU located?",
+"Does EDU offer CSE?",
+"How can I apply for admission?"
+ 
 ]
 
 threshold = 0.18

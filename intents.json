@@ -371,6 +371,31 @@
         "My pleasure! Let me know if you have any other questions about EDU."
       ]
     },
+
+    {
+    "tag": "out_of_scope",
+    "patterns": [
+        "What is the weather today?",
+        "Tell me a joke",
+        "Who is the president of Bangladesh?",
+        "What is the capital of Japan?",
+        "Tell me about cricket",
+        "How are you doing?",
+        "What is your favourite movie?",
+        "Can you sing a song?",
+        "Tell me a story",
+        "What is the meaning of life?",
+        "I want to play a game",
+        "What is the latest news?",
+        "Fuck you",
+        "You are useless",
+        "This is not helpful"
+     ],
+    "responses": [
+        "I am designed to answer questions about East Delta University. Please ask me something related to EDU."
+     ]
+    },
+
     {
       "tag": "goodbye",
       "patterns": [
